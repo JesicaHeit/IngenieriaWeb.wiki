@@ -3,7 +3,7 @@
 
 Sitio Web: http://todalabola.apphb.com/
 **Positivo:** Se puede estar notificado de los próximos eventos a realizar y también saber que boliches hay en alguna localidad.
-**Negativo:**Pide iniciar sesión para saber qué eventos vendrán a futuro.
+**Negativo:** Pide iniciar sesión para saber qué eventos vendrán a futuro.
 Intentamos registrarse varias veces y no se logró ya que da error el login.
  	     
 Sitio Web: http://beautydaily.herokuapp.com/
