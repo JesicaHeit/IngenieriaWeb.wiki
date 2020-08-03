@@ -19,7 +19,7 @@ Se puede hacer una revisión de mis anuncios, y del estado que se encuentra el m
 **Negativo:** No permite buscar avisos si no estás logueado
 
 Sitio Web: https://smrestaurantes.herokuapp.com/
-**Positivo: **Se pueden visualizar los menú y las sugerencias de los restaurantes.
+**Positivo:** Se pueden visualizar los menú y las sugerencias de los restaurantes.
 El inicio de sesión solo es necesario para comentar y/o reservar.
 **Negativo:** Sólo se puede observar de los restaurantes los horarios del día actual y no del resto de la semana.
 
