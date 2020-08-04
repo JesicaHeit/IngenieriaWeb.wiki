@@ -1,30 +1,32 @@
 ## **Punto 1**
-Ranking de Páginas Web (1 es el mejor)
-https://serviciosrafaela.herokuapp.com/home
+
+**Ranking de Páginas Web** (1 es el mejor)
+_**Aclaración:**_ El sitio Web: https://proyalquileres.herokuapp.com/ no se encuentra disponible, por lo tanto no se incluye en el ranking
+1- https://serviciosrafaela.herokuapp.com/home
 Positivo: Ofrece servicios de diferentes rubros. Buena navegación en la web. Publicamos un anuncio y pudimos buscarlo de manera muy simple. También pudimos editarlo y borrarlo sin inconvenientes. Posibilidad de hacer revisión sobre los anuncios publicados por usuario logueado, y del estado en que se encuentra el mismo (eliminado, disponible)
 Negativo: No permite buscar avisos si no estás logueado
 
-https://smrestaurantes.herokuapp.com/
+2- https://smrestaurantes.herokuapp.com/
 Positivo: Se pueden visualizar los menú y las sugerencias de los restaurantes. El inicio de sesión solo es necesario para comentar y/o reservar.
 Negativo: Sólo se puede observar de los restaurantes los horarios del día actual y no del resto de la semana.
 
-https://tpwebcine.herokuapp.com/
+3- https://tpwebcine.herokuapp.com/
 Positivo: Se muestran las películas de manera simple, rápida y se pueden ver los comentarios y/o reseñas de la misma.
 Negativo: Al seleccionar un cine en particular no se pueden observar ni las funciones ni las películas que posee. Las películas no tienen una pequeña descripción de las mismas.
 
-http://virtualclassroom-3.apphb.com/
+4- http://virtualclassroom-3.apphb.com/
 Positivo: Excelente el buscador de materias, trae los resultados mientras vas tipeando.
 Negativo: No pudimos realizar más pruebas ya que no pudimos loguearnos en la web, y por lo tanto, no permite entrar a las materias o indagar un poco más en el proyecto. 
 
-http://beautydaily.herokuapp.com/
+5- http://beautydaily.herokuapp.com/
 Positivo: Para crear una nueva cuenta, muestra avisos donde te indican sobre la seguridad de la contraseña y no permite guardar. De forma simple y sencilla se puede sacar un turno, buscar el día, hora y disponibilidad.
 Negativo: No permite enviar denuncias de forma anónima. Muchos de los productos están vacíos, como también no se encuentran las descripciones de los servicios.
 
-http://todalabola.apphb.com/
+6- http://todalabola.apphb.com/
 Positivo: Se puede estar notificado de los próximos eventos a realizar y también saber que boliches hay en alguna localidad.
 Negativo: Pide iniciar sesión para saber qué eventos vendrán a futuro. Intentamos registrarnos varias veces y no se logró ya que da error el login.
 
-https://tp-ingenieria-web.herokuapp.com/
+7- https://tp-ingenieria-web.herokuapp.com/
 Positivo: Ofrece restaurantes y ofertas laborales de los mismos. En éste último caso detalla la información necesaria como días y horarios.
 Negativo: buscador ineficiente: no soluciona o no da respuestas concretas. Errores ortográficos.
 
@@ -69,8 +71,46 @@ Ventajas: búsqueda fácil, recetas con videos, amplia variedad de recetas.
 Desventajas: imposibilidad de recuperar la receta si se borran las publicaciones.
 
 ## **Punto 4**
-**Clases de usuarios:**
+### **Clases de usuarios:**
 - **Administradores de la página web:** encargados de definir las reglas de la comunidad y de manejar los roles de usuarios.
 - **Moderadores:** encargados de controlar el contenido de la página, las publicaciones, los comentarios y las denuncias.
 - **Usuarios generales:** personas que utilizan el sitio por interés propio, para compartir recetas y conocer usuarios con los mismos intereses.
 - **Usuarios Verificados** (marcas de productos alimenticios y/o cocineros): Comparten sus recetas y sus secretos con el fin de poder mostrar sus productos, sus técnicas e incentivar a las personas al consumo.
+
+### **Perfiles de usuario: **
+ 
+Perfil 1: 
+Nombre: Luisina Ré
+Género : Femenino
+Edad: 26
+Ocupación: Abogada
+Expectativas en el sitio: Encontrar nuevas recetas, poder salir de lo cotidiano que una persona conoce y/o cocina, enriquecer el paladar, interactuar con otros usuarios.
+Dispositivo que utiliza para conectarse: smartphone.
+Conocimientos de informática: básico.
+ 
+Perfil 2:
+Nombre: Pedro Marcon
+Género: Masculino
+Edad: 35
+Ocupación: Cocinero
+Expectativas en el sitio: publicar sus recetas, mostrar sus conocimientos, incentivar el uso de ciertos productos, darse a conocer al público y tratar de lograr cierto reconocimiento.
+Dispositivo que utiliza para conectarse: computadora de escritorio con Windows 10
+Conocimientos de informática: intermedio.
+ 
+Perfil 3: 
+Nombre: Liliana Amaro
+Género: Femenino
+Edad: 32
+Ocupación: empleada en una cadena de productos alimenticios
+Expectativas en el sitio: publicar recetas fáciles de realizar utilizando ingredientes relacionados a su lugar de trabajo, incentivar el consumo de dichos productos, mostrar su calidad e  interactuar con otros usuarios.
+Dispositivo que utiliza para conectarse: laptop con Windows 10.
+Conocimientos de informática: intermedio.
+
+## **Punto 5**
+- **Administrador de Página Web:** El administrador de todo el sitio debe iniciar sesión y ver una página que muestra el curso de la comunidad con las estadísticas sobre la cantidad de nuevos usuarios registrados (usuarios generales o usuarios verificados), la cantidad de fotos adjuntadas en las recetas que se cargaron en el sistema, cantidad de recetas cargadas, la actividad dentro de las recetas (comentarios, votos). Usuarios que fueron denunciados por usuarios. Usuarios que fueron bloqueados por los moderadores
+ 
+- **Moderadores:** Son los encargados de controlar el contenido de la página, las publicaciones, los comentarios y las denuncias. que realicen los distintos tipos de usuarios
+ 
+- **Usuarios Generales:** Los usuarios generales son los encargados de consultar diferentes categorías de recetas y tips disponibles en el sistema. Por medio de secciones, búsquedas o Hashtags, el usuario puede consultar y adentrarse en las categorías específicas. Al acceder a las categorías y seleccionar una receta, podrá visualizar los ingredientes necesarios, el paso a paso de la misma, imágenes ilustrativas, podrá comentar o votar y ver comentarios/votos de otros usuarios. También tienen la posibilidad de crear su lista de recetas guardadas (solo ellos pueden verla), como también pueden subir sus recetas al mismo sitio web
+ 
+- **Usuarios Verificados:** Los usuarios verificados son los encargados de subir diferentes recetas y tips en el sistema. Recomendar los diferentes productos que utilizan para hacer una determinada receta. También contarán con su lista de deseos como los usuarios generales. Podrán votar las publicaciones, seguir a otros usuarios, etc.
