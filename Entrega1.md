@@ -68,8 +68,8 @@ Desventajas: imposibilidad de retomar inmediatamente la receta ante un imprevist
 Ventajas: búsqueda fácil, recetas con videos, amplia variedad de recetas.
 Desventajas: imposibilidad de recuperar la receta si se borran las publicaciones.
 
-**## Punto 4**
-**Clases de usuarios: **
+## **Punto 4**
+**Clases de usuarios:**
 - **Administradores de la página web:** encargados de definir las reglas de la comunidad y de manejar los roles de usuarios.
 - **Moderadores:** encargados de controlar el contenido de la página, las publicaciones, los comentarios y las denuncias.
 - **Usuarios generales:** personas que utilizan el sitio por interés propio, para compartir recetas y conocer usuarios con los mismos intereses.
