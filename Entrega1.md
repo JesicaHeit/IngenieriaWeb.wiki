@@ -2,6 +2,8 @@
 
 **Ranking de Páginas Web** (1 es el mejor)
 _**Aclaración:**_ El sitio Web: https://proyalquileres.herokuapp.com/ no se encuentra disponible, por lo tanto no se incluye en el ranking
+
+
 1- https://serviciosrafaela.herokuapp.com/home
 Positivo: Ofrece servicios de diferentes rubros. Buena navegación en la web. Publicamos un anuncio y pudimos buscarlo de manera muy simple. También pudimos editarlo y borrarlo sin inconvenientes. Posibilidad de hacer revisión sobre los anuncios publicados por usuario logueado, y del estado en que se encuentra el mismo (eliminado, disponible)
 Negativo: No permite buscar avisos si no estás logueado
