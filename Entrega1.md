@@ -79,7 +79,7 @@ Desventajas: imposibilidad de recuperar la receta si se borran las publicaciones
 - **Usuarios generales:** personas que utilizan el sitio por interés propio, para compartir recetas y conocer usuarios con los mismos intereses.
 - **Usuarios Verificados** (marcas de productos alimenticios y/o cocineros): Comparten sus recetas y sus secretos con el fin de poder mostrar sus productos, sus técnicas e incentivar a las personas al consumo.
 
-### **Perfiles de usuario: **
+### **Perfiles de usuario:**
  
 Perfil 1: 
 Nombre: Luisina Ré
