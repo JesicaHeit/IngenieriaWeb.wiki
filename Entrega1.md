@@ -68,9 +68,14 @@ Desventaja: se tiene que acudir siempre al video al necesitar consultar algo.
 **Páginas webs de cocina:**
 Ventajas: búsqueda fácil, amplia variedad de recetas.
 Desventajas: imposibilidad de retomar inmediatamente la receta ante un imprevisto (ej. cortes de luz/internet).
-**Redes sociales:**
-Ventajas: búsqueda fácil, recetas con videos, amplia variedad de recetas.
-Desventajas: imposibilidad de recuperar la receta si se borran las publicaciones.
+**Redes sociales (Facebook):**
+Ventajas: 
+- Permite buscar rápidamente a través del buscador.
+- En algunos casos, las recetas se muestran en forma de video, siendo la misma mas interactiva.
+- Las publicaciones pueden guardarse.
+Desventajas:
+- No hay una sección que sea exclusivamente para buscar Recetas. El usuario debe ir navegando según su búsqueda o en perfiles de su agrado.
+- Al no ser un sitio específico de recetas, no hay un orden a seguir en las publicaciones. Por ejemplo, puede pasar que un usuario esté interesado en la receta de un video publicado, pero que la publicación no exprese cantidades e ingredientes.
 
 ## **Punto 4**
 ### **Clases de usuarios:**
