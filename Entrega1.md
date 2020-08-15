@@ -65,9 +65,11 @@ Desventajas: tiempo necesario para asistir a un curso de cocina.
 **Youtube:**
 Ventajas: recetas en forma de videos, explicación muy detallada.
 Desventaja: se tiene que acudir siempre al video al necesitar consultar algo.
+
 **Páginas webs de cocina:**
 Ventajas: búsqueda fácil, amplia variedad de recetas.
 Desventajas: imposibilidad de retomar inmediatamente la receta ante un imprevisto (ej. cortes de luz/internet).
+
 **Redes sociales (Facebook):**
 Ventajas: 
 - Permite buscar rápidamente a través del buscador.
