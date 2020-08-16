@@ -1,6 +1,7 @@
 ## **Punto 1**
 
 **Ranking de Páginas Web** (1 es el mejor)
+
 _**Aclaración:**_ El sitio Web: https://proyalquileres.herokuapp.com/ no se encuentra disponible, por lo tanto no se incluye en el ranking
 
 
@@ -48,21 +49,48 @@ En este proyecto, buscamos llevar a cabo la realización de una comunidad online
 Actualmente existen distintos competidores:
 
 ### Offline:
+
 **Recetarios de Familia:**
-Ventajas: se busca ni bien se necesita, está disponible siempre
-Desventajas: los productos que se utilizaban en el momento de escribir la receta, en la actualidad no existen
+Ventajas: 
+- Contienen un detalle preciso de ingredientes, cantidades y del paso a paso.
+- Son muy útiles para hacer consultas rápidas. No hay posibilidad de inconvenientes de red o similares.
+- agregar
+
+Desventajas: 
+- No poseen una gran cantidad de recetas. Los recetarios suelen ser limitados.
+- En caso de recetarios viejos, es posible que con el paso del tiempo haya productos que ya no se comercialicen
+- agregar
 
 **Libros de Cocina:**
-Ventajas: se busca ni bien se necesita, está disponible siempre
-Desventajas: con el paso del tiempo se ponen en mal estado
+
+Ventajas: 
+se busca ni bien se necesita, está disponible siempre
+
+Desventajas: 
+con el paso del tiempo se ponen en mal estado
 
 **Canales de TV de Cocina:**
-Ventajas: explicación detallada.
+
+Ventajas: 
+- Explicación muy detallada en cuanto a ingredientes, cantidades y paso a paso.
+- La mayoría de los programas de cocina, suelen estar conducidos por profesionales de la gastronomía. Por lo tanto, se accede a contenido de calidad.
+- agregar
+
 Desventajas: imposibilidad de retomar la receta ante un imprevisto (ej. cortes de luz)
+- No es posible tener feedback. 
+- Al surgir un imprevisto (por ejemplo, cortes de luz), no es posible retomar la receta.
+- Las recetas por programa suelen ser pocas y por lo tanto, no es posible acceder a una amplia variedad de recetas
 
 **Cursos de cocina:**
-Ventajas: explicación detallada, obtención de título.
-Desventajas: tiempo necesario para asistir a un curso de cocina.
+Ventajas: 
+- La información que se obtiene en un curso de cocina es brindada por profesionales.
+- Se obtienen explicaciones muy detalladas y específicas en cuanto a ingredientes, cantidades y paso a paso. Además, es posible tener un feedback por parte de los profesores.
+- En la mayoría de los cursos, se obtiene un título o diploma.
+
+Desventajas: 
+- En la mayoría de los casos, los cursos de cocina son arancelados.
+- Se requiere de tiempo necesario para asistir a dichos cursos.
+- Generalmente, los cursos suelen estar destinados a un tipo de cocina (por ejemplo, pastelería); por lo tanto, es necesario realizar muchos cursos para obtener conocimientos en varias áreas.
 
 ### Online:
 **Youtube:**
@@ -87,7 +115,7 @@ Ventajas:
 Desventajas: 
 - No es posible publicar ni sugerir recetas
 - Las recetas no se pueden descargar, lo cual sería útil para consultarlas en caso de no tener conexión a internet.
-- 
+- agregar
 
 **Redes sociales (Facebook):**
 
