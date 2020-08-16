@@ -51,24 +51,39 @@ Actualmente existen distintos competidores:
 **Recetarios de Familia:**
 Ventajas: se busca ni bien se necesita, está disponible siempre
 Desventajas: los productos que se utilizaban en el momento de escribir la receta, en la actualidad no existen
+
 **Libros de Cocina:**
 Ventajas: se busca ni bien se necesita, está disponible siempre
 Desventajas: con el paso del tiempo se ponen en mal estado
+
 **Canales de TV de Cocina:**
 Ventajas: explicación detallada.
 Desventajas: imposibilidad de retomar la receta ante un imprevisto (ej. cortes de luz)
+
 **Cursos de cocina:**
 Ventajas: explicación detallada, obtención de título.
 Desventajas: tiempo necesario para asistir a un curso de cocina.
 
 ### Online:
 **Youtube:**
-Ventajas: recetas en forma de videos, explicación muy detallada.
-Desventaja: se tiene que acudir siempre al video al necesitar consultar algo.
+Ventajas: 
+- Recetas en formato vídeo, lo cual permite una explicación muy detallada.
+- La búsqueda de recetas se puede realizar muy facilmente a través del buscador.
+- Posibilidad de seguir canales de recetas de interés.
+Desventajas: 
+- No se puede buscar por categorías de recetas.
+- Necesidad de acudir siempre al vídeo al querer consultar algo.
+- Al no ser un sitio específico de recetas, no hay un orden a seguir en las publicaciones. Por ejemplo, puede pasar que un usuario esté interesado en la receta de un video publicado, pero que la publicación no exprese cantidades e ingredientes.
 
-**Páginas webs de cocina:**
-Ventajas: búsqueda fácil, amplia variedad de recetas.
-Desventajas: imposibilidad de retomar inmediatamente la receta ante un imprevisto (ej. cortes de luz/internet).
+**Páginas webs de cocina (Tastemade - https://es.tastemade.com/recetas):**
+Ventajas:
+- Las recetas se pueden guardar, permitiendo el acceso rápido a las mismas.
+- Posee una amplia variedad de recetas, divididas en categorías
+- Algunas recetas poseen también videos, los cuales le agregan un valor extra al contenido.
+Desventajas: 
+- No es posible publicar ni sugerir recetas
+- Las recetas no se pueden descargar, lo cual sería útil para consultarlas en caso de no tener conexión a internet.
+- 
 
 **Redes sociales (Facebook):**
 Ventajas: 
