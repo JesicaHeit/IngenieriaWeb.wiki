@@ -131,38 +131,100 @@ Desventajas:
 ## **Punto 4**
 ### **Clases de usuarios:**
 - **Administradores de la página web:** encargados de definir las reglas de la comunidad y de manejar los roles de usuarios.
+
 - **Moderadores:** encargados de controlar el contenido de la página, las publicaciones, los comentarios y las denuncias.
+
 - **Usuarios generales:** personas que utilizan el sitio por interés propio, para compartir recetas y conocer usuarios con los mismos intereses.
+
 - **Usuarios Verificados** (marcas de productos alimenticios y/o cocineros): Comparten sus recetas y sus secretos con el fin de poder mostrar sus productos, sus técnicas e incentivar a las personas al consumo.
 
 ### **Perfiles de usuario:**
  
-Perfil 1: 
-Nombre: Luisina Ré
-Género : Femenino
-Edad: 26
-Ocupación: Abogada
-Expectativas en el sitio: Encontrar nuevas recetas, poder salir de lo cotidiano que una persona conoce y/o cocina, enriquecer el paladar, interactuar con otros usuarios.
-Dispositivo que utiliza para conectarse: smartphone.
-Conocimientos de informática: básico.
+**Perfil 1:** 
+
+- **Nombre:** Luisina Ré
+
+- **Edad:** 26
+
+- **Dirección**: agregar
+
+- **Ocupación:** Abogada
+
+- **Ingresos**: agregar
+
+- **Experiencia en cocina**: agregar
+
+- **Objetivo a corto plazo:** agregar
+
+- **Objetivo a largo plazo:** agregar
+
+- **Preguntas inmediatas:** agregar
+
+- **Otros intereses:** agregar
+
+- **Expectativas en el sitio:** Encontrar nuevas recetas, poder salir de lo cotidiano que una persona conoce y/o cocina, enriquecer el paladar, interactuar con otros usuarios.
+
+- **Dispositivo que utiliza para conectarse:** smartphone.
+
+- **Experiencia con la tecnología de la información**: agregar
+
  
-Perfil 2:
-Nombre: Pedro Marcon
-Género: Masculino
-Edad: 35
-Ocupación: Cocinero
-Expectativas en el sitio: publicar sus recetas, mostrar sus conocimientos, incentivar el uso de ciertos productos, darse a conocer al público y tratar de lograr cierto reconocimiento.
-Dispositivo que utiliza para conectarse: computadora de escritorio con Windows 10
-Conocimientos de informática: intermedio.
+**Perfil 2:**
+
+- **Nombre:** Pedro Marcon
+
+- **Edad:** 35
+
+- **Dirección**: agregar
+
+- **Ocupación:** Cocinero
+
+- **Ingresos**: agregar
+
+- **Experiencia en cocina**: agregar
+
+- **Objetivo a corto plazo:** agregar
+
+- **Objetivo a largo plazo:** agregar
+
+- **Preguntas inmediatas:** agregar
+
+- **Otros intereses:** agregar
+
+- **Expectativas en el sitio:** publicar sus recetas, mostrar sus conocimientos, incentivar el uso de ciertos productos, darse a conocer al público y tratar de lograr cierto reconocimiento.
+
+- **Dispositivo que utiliza para conectarse:** computadora de escritorio con Windows 10
+
+- **Experiencia con la tecnología de la información**: intermedio - ampliar
+
  
-Perfil 3: 
-Nombre: Liliana Amaro
-Género: Femenino
-Edad: 32
-Ocupación: empleada en una cadena de productos alimenticios
-Expectativas en el sitio: publicar recetas fáciles de realizar utilizando ingredientes relacionados a su lugar de trabajo, incentivar el consumo de dichos productos, mostrar su calidad e  interactuar con otros usuarios.
-Dispositivo que utiliza para conectarse: laptop con Windows 10.
-Conocimientos de informática: intermedio.
+**Perfil 3:**
+
+- **Nombre:** Liliana Amaro
+
+- **Edad:** 32
+
+- **Dirección**: agregar
+
+- **Ocupación:** empleada en una cadena de productos alimenticios
+
+- **Ingresos**: agregar
+
+- **Experiencia en cocina**: agregar
+
+- **Objetivo a corto plazo:** agregar
+
+- **Objetivo a largo plazo:** agregar
+
+- **Preguntas inmediatas:** agregar
+
+- **Otros intereses:** agregar
+
+- **Expectativas en el sitio:** publicar recetas fáciles de realizar utilizando ingredientes relacionados a su lugar de trabajo, incentivar el consumo de dichos productos, mostrar su calidad e  interactuar con otros usuarios.
+
+- **Dispositivo que utiliza para conectarse:** laptop con Windows 10.
+
+- **Experiencia con la tecnología de la información**: intermedio - describir.
 
 ## **Punto 5**
 - **Administrador de Página Web:** El administrador de todo el sitio debe iniciar sesión y ver una página que muestra el curso de la comunidad con las estadísticas sobre la cantidad de nuevos usuarios registrados (usuarios generales o usuarios verificados), la cantidad de fotos adjuntadas en las recetas que se cargaron en el sistema, cantidad de recetas cargadas, la actividad dentro de las recetas (comentarios, votos). Usuarios que fueron denunciados por usuarios. Usuarios que fueron bloqueados por los moderadores
