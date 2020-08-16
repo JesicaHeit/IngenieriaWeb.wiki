@@ -66,30 +66,36 @@ Desventajas: tiempo necesario para asistir a un curso de cocina.
 
 ### Online:
 **Youtube:**
+
 Ventajas: 
 - Recetas en formato vídeo, lo cual permite una explicación muy detallada.
 - La búsqueda de recetas se puede realizar muy facilmente a través del buscador.
 - Posibilidad de seguir canales de recetas de interés.
+
 Desventajas: 
 - No se puede buscar por categorías de recetas.
 - Necesidad de acudir siempre al vídeo al querer consultar algo.
 - Al no ser un sitio específico de recetas, no hay un orden a seguir en las publicaciones. Por ejemplo, puede pasar que un usuario esté interesado en la receta de un video publicado, pero que la publicación no exprese cantidades e ingredientes.
 
 **Páginas webs de cocina (Tastemade - https://es.tastemade.com/recetas):**
+
 Ventajas:
 - Las recetas se pueden guardar, permitiendo el acceso rápido a las mismas.
 - Posee una amplia variedad de recetas, divididas en categorías
 - Algunas recetas poseen también videos, los cuales le agregan un valor extra al contenido.
+
 Desventajas: 
 - No es posible publicar ni sugerir recetas
 - Las recetas no se pueden descargar, lo cual sería útil para consultarlas en caso de no tener conexión a internet.
 - 
 
 **Redes sociales (Facebook):**
+
 Ventajas: 
 - Permite buscar rápidamente a través del buscador.
 - En algunos casos, las recetas se muestran en forma de video, siendo la misma mas interactiva.
 - Las publicaciones pueden guardarse.
+
 Desventajas:
 - No hay una sección que sea exclusivamente para buscar Recetas. El usuario debe ir navegando según su búsqueda o en perfiles de su agrado.
 - Al no ser un sitio específico de recetas, no hay un orden a seguir en las publicaciones. Por ejemplo, puede pasar que un usuario esté interesado en la receta de un video publicado, pero que la publicación no exprese cantidades e ingredientes.
