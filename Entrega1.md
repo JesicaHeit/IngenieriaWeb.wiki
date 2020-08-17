@@ -86,6 +86,7 @@ Desventajas: imposibilidad de retomar la receta ante un imprevisto (ej. cortes d
 - Las recetas por programa suelen ser pocas y por lo tanto, no es posible acceder a una amplia variedad de recetas
 
 **Cursos de cocina (IGA, IAG, EAG):**
+
 Ventajas: 
 - La información que se obtiene en un curso de cocina es brindada por profesionales.
 - Se obtienen explicaciones muy detalladas y específicas en cuanto a ingredientes, cantidades y paso a paso. Además, es posible tener un feedback por parte de los profesores.
