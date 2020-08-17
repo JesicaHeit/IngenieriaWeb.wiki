@@ -46,7 +46,7 @@ En este proyecto, buscamos llevar a cabo la realización de una comunidad online
 - Las publicaciones pueden denunciarse. Cuando una publicación llega a un número fijo de denuncias, la misma es borrada de la comunidad.
 
 ## **Motivación:**
-La principal motivación para realizar esta página web es la de que no existen páginas de este modo en la actualidad, si las hay en donde una marca reconocida suba recetas y tips pero usando sus productos o también hay cocineros que tienen sus páginas donde suben sus recetas, peor no hay un foro donde participen tanto las marcas reconocidas, cocineros y personas que no tienen tanto conocimiento sobre gastronomía.
+La principal motivación para realizar esta página web es la de que no existen páginas de este modo en la actualidad, si las hay en donde una marca reconocida suba recetas y tips pero usando sus productos o también hay cocineros que tienen sus páginas donde suben sus recetas, pero no hay un foro donde participen tanto las marcas reconocidas, cocineros y personas que no tienen tanto conocimiento sobre gastronomía.
 Por eso decidimos crear esta página, con el motivo principal de reunir en un mismo sitio a todos los tipos de personas y marcas, además de poder generar un vinculo de ida y vuelta entre usuarios comunes (personas con poco o sin conocimiento en el rubro) y usuarios verificados (marcas, cocineros profesionales)
 
 # **Punto 3 - Análisis Competitivo**
@@ -150,27 +150,27 @@ Desventajas:
 
 - **Edad:** 26
 
-- **Dirección**: agregar
+- **Dirección**: Hipólito Irigoyen 225
 
 - **Ocupación:** Abogada
 
-- **Ingresos**: agregar
+- **Ingresos**: $50.000
 
-- **Experiencia en cocina**: agregar
+- **Experiencia en cocina**: Cocinera Amateur
 
-- **Objetivo a corto plazo:** agregar
+- **Objetivo a corto plazo:** Encontrar recetas y tips para su interés, de forma que así pueda empezar a mejorar sus habilidades en la cocina
 
-- **Objetivo a largo plazo:** agregar
+- **Objetivo a largo plazo:** Llegar a ser una mejor cocinera en varias areas
 
-- **Preguntas inmediatas:** agregar
+- **Preguntas inmediatas:** ¿Cómo puedo ser parte de la comunidad de Cocina? ¿Se pueden sustituir ingredientes que no se tienen por otros con las mismas propiedades?
 
-- **Otros intereses:** agregar
+- **Otros intereses:** Ir a cenar con sus amigos, viajes con su novio, aprender idiomas
 
 - **Expectativas en el sitio:** Encontrar nuevas recetas, poder salir de lo cotidiano que una persona conoce y/o cocina, enriquecer el paladar, interactuar con otros usuarios.
 
 - **Dispositivo que utiliza para conectarse:** smartphone.
 
-- **Experiencia con la tecnología de la información**: agregar
+- **Experiencia con la tecnología de la información**: Utiliza apps móviles para las redes sociales como Instagram, Facebook. Utiliza mucho lo que son documentos de textos y el navegador para realizar su trabajo.
 
  
 **Perfil 2:**
@@ -179,27 +179,27 @@ Desventajas:
 
 - **Edad:** 35
 
-- **Dirección**: agregar
+- **Dirección**: Luis Fanti 1035
 
 - **Ocupación:** Cocinero
 
-- **Ingresos**: agregar
+- **Ingresos**: $80.000
 
-- **Experiencia en cocina**: agregar
+- **Experiencia en cocina**: Cursos realizados de Cocina Light Y Saludable, Cocina Nikkei, Wok Y Chifa, Fanáticos De La Carne
 
-- **Objetivo a corto plazo:** agregar
+- **Objetivo a corto plazo:** Brindar sus conocimientos a la comunidad
 
-- **Objetivo a largo plazo:** agregar
+- **Objetivo a largo plazo:** Ser un cocinero reconocido y poder obtener su propio restaurante
 
-- **Preguntas inmediatas:** agregar
+- **Preguntas inmediatas:** ¿Cómo puedo obtener mas reconocimiento? ¿Cómo puedo atraer a más personas para que vean mis recetas?
 
-- **Otros intereses:** agregar
+- **Otros intereses:** Jugar Golf, hacer excursiones, salir de viaje
 
 - **Expectativas en el sitio:** publicar sus recetas, mostrar sus conocimientos, incentivar el uso de ciertos productos, darse a conocer al público y tratar de lograr cierto reconocimiento.
 
 - **Dispositivo que utiliza para conectarse:** computadora de escritorio con Windows 10
 
-- **Experiencia con la tecnología de la información**: intermedio - ampliar
+- **Experiencia con la tecnología de la información**: intermedio - Tiene una cuenta en Instagram donde sube vídeos cortos de algunas recetas. Utiliza la plataforma de YouTube para subir sus recetas bien explicadas.
 
  
 **Perfil 3:**
