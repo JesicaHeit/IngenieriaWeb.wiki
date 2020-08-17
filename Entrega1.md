@@ -121,7 +121,7 @@ Desventajas:
 - Las recetas no se pueden descargar, lo cual sería útil para consultarlas en caso de no tener conexión a internet.
 - agregar
 
-**Redes sociales (Facebook):**
+**Redes sociales (Facebook - Bien Tasty: https://www.facebook.com/bientasty):**
 
 Ventajas: 
 - Permite buscar rápidamente a través del buscador.
