@@ -1,4 +1,4 @@
-## **Punto 1 - Revisión Previa**
+# **Punto 1 - Revisión Previa**
 
 **Ranking de Páginas Web** (1 es el mejor)
 
@@ -33,7 +33,7 @@ Negativo: Pide iniciar sesión para saber qué eventos vendrán a futuro. Intent
 Positivo: Ofrece restaurantes y ofertas laborales de los mismos. En éste último caso detalla la información necesaria como días y horarios.
 Negativo: buscador ineficiente: no soluciona o no da respuestas concretas. Errores ortográficos.
 
-## **Punto 2 - Justificación del Proyecto**
+# **Punto 2 - Justificación del Proyecto**
 En este proyecto, buscamos llevar a cabo la realización de una comunidad online de recetas de cocina que cuente con las siguientes características:
 - Los usuarios pueden ingresar a la comunidad y visualizar algunas recetas y tips de cocina sin necesidad de registrarse.
 - Los usuarios deben registrarse para tener la posibilidad de publicar recetas y tips de cocina.
@@ -49,7 +49,7 @@ En este proyecto, buscamos llevar a cabo la realización de una comunidad online
 La principal motivación para realizar esta página web es la de que no existen páginas de este modo en la actualidad, si las hay en donde una marca reconocida suba recetas y tips pero usando sus productos o también hay cocineros que tienen sus páginas donde suben sus recetas, peor no hay un foro donde participen tanto las marcas reconocidas, cocineros y personas que no tienen tanto conocimiento sobre gastronomía.
 Por eso decidimos crear esta página, con el motivo principal de reunir en un mismo sitio a todos los tipos de personas y marcas, además de poder generar un vinculo de ida y vuelta entre usuarios comunes (personas con poco o sin conocimiento en el rubro) y usuarios verificados (marcas, cocineros profesionales)
 
-## **Punto 3 - Análisis Competitivo**
+# **Punto 3 - Análisis Competitivo**
 Actualmente existen distintos competidores:
 
 ### Offline:
@@ -132,7 +132,7 @@ Desventajas:
 - No hay una sección que sea exclusivamente para buscar Recetas. El usuario debe ir navegando según su búsqueda o en perfiles de su agrado.
 - Al no ser un sitio específico de recetas, no hay un orden a seguir en las publicaciones. Por ejemplo, puede pasar que un usuario esté interesado en la receta de un video publicado, pero que la publicación no exprese cantidades e ingredientes.
 
-## **Punto 4 - Identificación de Usuarios**
+# **Punto 4 - Identificación de Usuarios**
 ### **Clases de usuarios:**
 - **Administradores de la página web:** encargados de definir las reglas de la comunidad y de manejar los roles de usuarios.
 
@@ -230,7 +230,7 @@ Desventajas:
 
 - **Experiencia con la tecnología de la información**: intermedio - describir.
 
-## **Punto 5 - Escenarios de Uso**
+# **Punto 5 - Escenarios de Uso**
 - **Administrador de Página Web:** El administrador de todo el sitio debe iniciar sesión y ver una página que muestra el curso de la comunidad con las estadísticas sobre la cantidad de nuevos usuarios registrados (usuarios generales o usuarios verificados), la cantidad de fotos adjuntadas en las recetas que se cargaron en el sistema, cantidad de recetas cargadas, la actividad dentro de las recetas (comentarios, votos). Usuarios que fueron denunciados por usuarios. Usuarios que fueron bloqueados por los moderadores
  
 - **Moderadores:** Son los encargados de controlar el contenido de la página, las publicaciones, los comentarios y las denuncias. que realicen los distintos tipos de usuarios
