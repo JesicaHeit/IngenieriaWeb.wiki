@@ -65,7 +65,7 @@ Desventajas:
 - En caso de recetarios viejos, es posible que con el paso del tiempo haya productos que ya no se comercialicen
 - agregar
 
-**Libros de Cocina:**
+**Libros de Cocina (Dulce 24 hs, Doña Petrona, Come Consciente):**
 
 Ventajas: 
 se busca ni bien se necesita, está disponible siempre
@@ -73,7 +73,7 @@ se busca ni bien se necesita, está disponible siempre
 Desventajas: 
 con el paso del tiempo se ponen en mal estado
 
-**Canales de TV de Cocina:**
+**Canales de TV de Cocina (Morfi, El Gourmet, Los Petersen):**
 
 Ventajas: 
 - Explicación muy detallada en cuanto a ingredientes, cantidades y paso a paso.
@@ -85,7 +85,7 @@ Desventajas: imposibilidad de retomar la receta ante un imprevisto (ej. cortes d
 - Al surgir un imprevisto (por ejemplo, cortes de luz), no es posible retomar la receta.
 - Las recetas por programa suelen ser pocas y por lo tanto, no es posible acceder a una amplia variedad de recetas
 
-**Cursos de cocina:**
+**Cursos de cocina (IGA, IAG, EAG):**
 Ventajas: 
 - La información que se obtiene en un curso de cocina es brindada por profesionales.
 - Se obtienen explicaciones muy detalladas y específicas en cuanto a ingredientes, cantidades y paso a paso. Además, es posible tener un feedback por parte de los profesores.
@@ -97,7 +97,7 @@ Desventajas:
 - Generalmente, los cursos suelen estar destinados a un tipo de cocina (por ejemplo, pastelería); por lo tanto, es necesario realizar muchos cursos para obtener conocimientos en varias áreas.
 
 ### Online:
-**Youtube:**
+**Youtube (Paulina Cocina - https://www.youtube.com/user/paulinacocina):**
 
 Ventajas: 
 - Recetas en formato vídeo, lo cual permite una explicación muy detallada.
