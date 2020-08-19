@@ -135,9 +135,9 @@ Desventajas:
 
 # **Punto 4 - Identificación de Usuarios**
 ### **Clases de usuarios:**
-- **Administradores de la página web:** encargados de definir las reglas de la comunidad y de manejar los roles de usuarios.
+- **Administradores de la página web:** encargados de definir las reglas de la comunidad y de manejar los roles de usuarios.Además tienen la función de agregar, modificar, o eliminar cualquier contenido de la misma
 
-- **Moderadores:** encargados de controlar el contenido de la página, las publicaciones, los comentarios y las denuncias.
+- **Moderadores:** encargados de controlar el contenido de la página, las publicaciones, los comentarios (ofensivos) y las denuncias.
 
 - **Usuarios generales:** personas que utilizan el sitio por interés propio, para compartir recetas y conocer usuarios con los mismos intereses.
 
@@ -209,11 +209,11 @@ Desventajas:
 
 - **Edad:** 32
 
-- **Dirección**: agregar
+- **Dirección**: Poggi 1569
 
 - **Ocupación:** empleada en una cadena de productos alimenticios
 
-- **Ingresos**: agregar
+- **Ingresos**: $35.000
 
 - **Experiencia en cocina**: agregar
 
@@ -223,19 +223,19 @@ Desventajas:
 
 - **Preguntas inmediatas:** agregar
 
-- **Otros intereses:** agregar
+- **Otros intereses:** Ir a bailar, pasear a sus mascotas, tomar un buen vino los fin de semana
 
 - **Expectativas en el sitio:** publicar recetas fáciles de realizar utilizando ingredientes relacionados a su lugar de trabajo, incentivar el consumo de dichos productos, mostrar su calidad e  interactuar con otros usuarios.
 
-- **Dispositivo que utiliza para conectarse:** laptop con Windows 10.
+- **Dispositivo que utiliza para conectarse:** notebook con Windows 10.
 
 - **Experiencia con la tecnología de la información**: intermedio - describir.
 
 # **Punto 5 - Escenarios de Uso**
 - **Administrador de Página Web:** El administrador de todo el sitio debe iniciar sesión y ver una página que muestra el curso de la comunidad con las estadísticas sobre la cantidad de nuevos usuarios registrados (usuarios generales o usuarios verificados), la cantidad de fotos adjuntadas en las recetas que se cargaron en el sistema, cantidad de recetas cargadas, la actividad dentro de las recetas (comentarios, votos). Usuarios que fueron denunciados por usuarios. Usuarios que fueron bloqueados por los moderadores
  
-- **Moderadores:** Son los encargados de controlar el contenido de la página, las publicaciones, los comentarios y las denuncias que realicen los distintos tipos de usuarios. Disfrutan del contenido del sitio, brinda su aporte para que se mantenga la buena comunicación y el buen trato entre los usuarios, al mismo tiempo puede interactuar con ellos por diferentes motivos. Lo que más desea es que el sitio siga creciendo y se pueda mantener la armonía del mismo y poder seguir encontrando en la web un lugar donde sentirse cómodo y al mismo tiempo disfrutar de buenas recetas.
+- **Moderadores:** Son los encargados de controlar el contenido de la página, las publicaciones, los comentarios y las denuncias que realicen los distintos tipos de usuarios. Su objetivo principal es que el sitio siga creciendo y se pueda mantener la armonía del mismo y poder seguir encontrando en la web un lugar donde sentirse cómodo y al mismo tiempo disfrutar de buenas recetas.
  
 - **Usuarios Generales:** Los usuarios generales son los encargados de consultar diferentes categorías de recetas y tips disponibles en el sistema. Por medio de secciones, búsquedas o Hashtags, el usuario puede consultar y adentrarse en las categorías específicas. Al acceder a las categorías y seleccionar una receta, podrá visualizar los ingredientes necesarios, el paso a paso de la misma, imágenes ilustrativas, podrá comentar o votar y ver comentarios/votos de otros usuarios. También tienen la posibilidad de crear su lista de recetas guardadas (solo ellos pueden verla), como también pueden subir sus recetas al mismo sitio web
  
-- **Usuarios Verificados:** Los usuarios verificados son los encargados de subir diferentes recetas y tips en el sistema. Recomendar los diferentes productos que utilizan para hacer una determinada receta. Su mayor deseo es poder llegar a nuevo público que no los tienen en consideración, explorar otros tipos de alternativas y no solamente quedarse con las redes sociales clásicas, buscan expandirse y lograr que sus productos sean tenidos en cuentas y se seleccionen por encima de las otras alternativas, lo que resultaría para ellos una ganancia en términos tanto profesional, económicos y de reconocimiento. También contarán con su lista de deseos como los usuarios generales. Podrán votar las publicaciones, seguir a otros usuarios, etc.
+- **Usuarios Verificados:** Los usuarios verificados son los encargados de subir diferentes recetas y tips en el sistema. Recomendar los diferentes productos que utilizan para hacer una determinada receta. Su objetivo es llegar a un nuevo público, explorar otros tipos de alternativas y no quedarse solamente con las redes sociales, buscan expandirse y lograr que sus productos sean tenidos en cuenta y que se seleccionen por encima de otras alternativas, lo que resultaría para ellos en una ganancia en términos tanto profesionales, económicos y de reconocimiento. También contarán con su lista de deseos como los usuarios generales. Podrán votar las publicaciones, seguir a otros usuarios, etc.
