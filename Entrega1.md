@@ -46,8 +46,9 @@ En este proyecto, buscamos llevar a cabo la realización de una comunidad online
 - Las publicaciones pueden denunciarse. Cuando una publicación llega a un número fijo de denuncias, la misma es borrada de la comunidad.
 
 ## **Motivación:**
-La principal motivación para realizar esta página web es la de que no existen páginas de este modo en la actualidad, si las hay en donde una marca reconocida suba recetas y tips pero usando sus productos o también hay cocineros que tienen sus páginas donde suben sus recetas, pero no hay un foro donde participen tanto las marcas reconocidas, cocineros y personas que no tienen tanto conocimiento sobre gastronomía.
-Por eso decidimos crear esta página, con el motivo principal de reunir en un mismo sitio a todos los tipos de personas y marcas, además de poder generar un vinculo de ida y vuelta entre usuarios comunes (personas con poco o sin conocimiento en el rubro) y usuarios verificados (marcas, cocineros profesionales)
+La principal motivación para realizar esta página web es que no existen comunidades exclusivas de gastronomía en la actualidad. Si bien las marcas y profesionales suelen tener sus propias páginas web donde suben sus recetas y tips, no hay una comunidad donde participen desde personas sin tantos conocimientos sobre gastronomía, hasta chefs reconocidos y marcas gastronómicas.
+
+Por lo anteriormente mencionado decidimos crear esta página, con el motivo principal de reunir en un mismo sitio a muchas personas, con un único interés, donde se genere un vínculo de ida y vuelta entre usuarios comunes (personas con poco o sin conocimiento en el rubro) y usuarios verificados (marcas y cocineros profesionales)
 
 # **Punto 3 - Análisis Competitivo**
 Actualmente existen distintos competidores:
@@ -59,20 +60,12 @@ Actualmente existen distintos competidores:
 Ventajas: 
 - Contienen un detalle preciso de ingredientes, cantidades y del paso a paso.
 - Son muy útiles para hacer consultas rápidas. No hay posibilidad de inconvenientes de red o similares.
-- Se siguen pasando las recetas de generación en generación
+- Se siguen pasando las recetas de generación en generación. En la mayoría de los casos son parte de la tradición familiar.
 
 Desventajas: 
 - No poseen una gran cantidad de recetas. Los recetarios suelen ser limitados.
 - En caso de recetarios viejos, es posible que con el paso del tiempo haya productos que ya no se comercialicen
 - Cuando un recetario es muy viejo, se tienden a hacer inentendibles las recetas
-
-**Libros de Cocina (Dulce 24 hs, Doña Petrona, Come Consciente):**
-
-Ventajas: 
-se busca ni bien se necesita, está disponible siempre
-
-Desventajas: 
-con el paso del tiempo se ponen en mal estado
 
 **Canales de TV de Cocina (Morfi, El Gourmet, Los Petersen):**
 
@@ -123,7 +116,7 @@ Desventajas:
 - Las recetas no se pueden descargar, lo cual sería útil para consultarlas en caso de no tener conexión a internet.
 - No es posible tener un ida y vuelta con el creador de la misma
 
-**Redes sociales (Facebook - Bien Tasty - https://www.facebook.com/bientasty):**
+**Redes sociales (Facebook):**
 
 Ventajas: 
 - Permite buscar rápidamente a través del buscador.
@@ -132,6 +125,7 @@ Ventajas:
 
 Desventajas:
 - No hay una sección que sea exclusivamente para buscar Recetas. El usuario debe ir navegando según su búsqueda o en perfiles de su agrado.
+- No hay una sección que permita explorar perfiles o páginas de cocina dentro de Facebook. El usuario debe ir descubriéndolas.
 - Al no ser un sitio específico de recetas, no hay un orden a seguir en las publicaciones. Por ejemplo, puede pasar que un usuario esté interesado en la receta de un video publicado, pero que la publicación no exprese cantidades e ingredientes.
 
 # **Punto 4 - Identificación de Usuarios**
