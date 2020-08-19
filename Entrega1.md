@@ -55,15 +55,16 @@ Actualmente existen distintos competidores:
 ### Offline:
 
 **Recetarios de Familia:**
+
 Ventajas: 
 - Contienen un detalle preciso de ingredientes, cantidades y del paso a paso.
 - Son muy útiles para hacer consultas rápidas. No hay posibilidad de inconvenientes de red o similares.
-- agregar
+- Se siguen pasando las recetas de generación en generación
 
 Desventajas: 
 - No poseen una gran cantidad de recetas. Los recetarios suelen ser limitados.
 - En caso de recetarios viejos, es posible que con el paso del tiempo haya productos que ya no se comercialicen
-- agregar
+- Cuando un recetario es muy viejo, se tienden a hacer inentendibles las recetas
 
 **Libros de Cocina (Dulce 24 hs, Doña Petrona, Come Consciente):**
 
@@ -78,7 +79,7 @@ con el paso del tiempo se ponen en mal estado
 Ventajas: 
 - Explicación muy detallada en cuanto a ingredientes, cantidades y paso a paso.
 - La mayoría de los programas de cocina, suelen estar conducidos por profesionales de la gastronomía. Por lo tanto, se accede a contenido de calidad.
-- agregar
+- Existe una buena variedad de programas de diferentes rubros de la cocina (gourmet, pastelería, etc)
 
 Desventajas: imposibilidad de retomar la receta ante un imprevisto (ej. cortes de luz)
 - No es posible tener feedback. 
@@ -120,7 +121,7 @@ Ventajas:
 Desventajas: 
 - No es posible publicar ni sugerir recetas
 - Las recetas no se pueden descargar, lo cual sería útil para consultarlas en caso de no tener conexión a internet.
-- agregar
+- No es posible tener un ida y vuelta con el creador de la misma
 
 **Redes sociales (Facebook - Bien Tasty - https://www.facebook.com/bientasty):**
 
