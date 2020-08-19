@@ -179,7 +179,7 @@ Desventajas:
 
 - **Ocupación:** Chef.
 
-- **Ingresos**: $80.000
+- **Ingresos**: $50.000 al mes
 
 - **Experiencia en cocina**: alta. Posee varios cursos gastronómicos realizados: cocina saludable, cocina nikkei, wok y chifa, entre otros.
 
@@ -187,44 +187,44 @@ Desventajas:
 
 - **Objetivo a largo plazo:** ser un chef reconocido en el país y poder tener su propio restaurante.
 
-- **Preguntas inmediatas:** ¿Cómo puedo obtener mas reconocimiento? ¿Cómo puedo atraer a más personas para que vean mis recetas? ¿Qué tipos de receta le interesa a la gente actualmente?
+- **Preguntas inmediatas:** ¿Cómo puedo obtener mas reconocimiento? ¿Cómo puedo atraer a más personas para que vean mis recetas? ¿Qué tipos de recetas les interesa a la gente actualmente? ¿Qué recetas puedo publicar según la estación del año?
 
-- **Otros intereses:** Jugar Golf, hacer excursiones, salir de viaje
+- **Otros intereses:** jugar golf, ver películas, hacer excursiones, recorrer la ciudad en bicicleta
 
 - **Expectativas en el sitio:** publicar sus recetas, mostrar sus conocimientos, incentivar el uso de ciertos productos, darse a conocer al público y tratar de lograr cierto reconocimiento.
 
 - **Dispositivo que utiliza para conectarse:** computadora de escritorio con Windows 10
 
-- **Experiencia con la tecnología de la información**: intermedio - Tiene una cuenta en Instagram donde sube vídeos cortos de algunas recetas. Utiliza la plataforma de YouTube para subir sus recetas bien explicadas.
+- **Experiencia con la tecnología de la información**: intermedio. Posee una cuenta de Instagram donde sube contenido y videos de recetas. También posee un canal de YouTube para subir el paso a paso completo de sus recetas. Todo el contenido de sus redes es generado y editado por él. Tiene un buen manejo de la computadora, la utiliza también para investigar e informarse.
 
  
 **Perfil 3:**
 
 - **Nombre:** Liliana Amaro
 
-- **Edad:** 32
+- **Edad:** 40
 
-- **Dirección**: Poggi 1569
+- **Dirección**: casa en la ciudad de Rafaela.
 
 - **Ocupación:** empleada en una cadena de productos alimenticios
 
-- **Ingresos**: $35.000
+- **Ingresos**: $38.000 al mes
 
-- **Experiencia en cocina**: agregar
+- **Experiencia en cocina**: posee experiencia intermedia, cocina todos los días en su casa y se interesa por aprender sobre pastelería.
 
-- **Objetivo a corto plazo:** agregar
+- **Objetivo a corto plazo:** encontrar nuevas recetas para realizarlas.
 
-- **Objetivo a largo plazo:** agregar
+- **Objetivo a largo plazo:** poder publicar sus propias recetas con los productos de su lugar de trabajo y obtener buenas puntuaciones.
 
-- **Preguntas inmediatas:** agregar
+- **Preguntas inmediatas:** ¿Qué receta puedo realizar con los lácteos de la marca Ilolay? ¿Qué variantes puedo tener de una misma receta?
 
-- **Otros intereses:** Ir a bailar, pasear a sus mascotas, tomar un buen vino los fin de semana
+- **Otros intereses:** pasear a sus mascotas, conocer bares de la ciudad, ir a bailar.
 
-- **Expectativas en el sitio:** publicar recetas fáciles de realizar utilizando ingredientes relacionados a su lugar de trabajo, incentivar el consumo de dichos productos, mostrar su calidad e  interactuar con otros usuarios.
+- **Expectativas en el sitio:** publicar recetas fáciles de realizar utilizando ingredientes relacionados a su lugar de trabajo, incentivar el consumo de dichos productos, mostrar su calidad e interactuar con otros usuarios. Poder utilizar la página tanto personal como profesionalmente.
 
 - **Dispositivo que utiliza para conectarse:** notebook con Windows 10.
 
-- **Experiencia con la tecnología de la información**: intermedio - describir.
+- **Experiencia con la tecnología de la información**: intermedio. Trabaja algunos días de la semana home office, posee las aplicaciones necesarias para realizar su trabajo y comunicarse con sus compañeros. Utiliza las aplicaciones de redes sociales para mantenerse informada y comunicarse. Todas las mañanas lee el diario digital. 
 
 # **Punto 5 - Escenarios de Uso**
 - **Administrador de Página Web:** El administrador de todo el sitio debe iniciar sesión y ver una página que muestra el curso de la comunidad con las estadísticas sobre la cantidad de nuevos usuarios registrados (usuarios generales o usuarios verificados), la cantidad de fotos adjuntadas en las recetas que se cargaron en el sistema, cantidad de recetas cargadas, la actividad dentro de las recetas (comentarios, votos). Usuarios que fueron denunciados por usuarios. Usuarios que fueron bloqueados por los moderadores
