@@ -146,48 +146,48 @@ Desventajas:
 
 - **Edad:** 26
 
-- **Dirección**: Hipólito Irigoyen 225
+- **Dirección**: departamento en la ciudad de Buenos Aires.
 
 - **Ocupación:** Abogada
 
-- **Ingresos**: $50.000
+- **Ingresos**: $65.000 al mes.
 
-- **Experiencia en cocina**: Cocinera Amateur
+- **Experiencia en cocina**: posee poca experiencia en la cocina. Cocina en su hogar y para sus familiares.
 
-- **Objetivo a corto plazo:** Encontrar recetas y tips para su interés, de forma que así pueda empezar a mejorar sus habilidades en la cocina
+- **Objetivo a corto plazo:** encontrar recetas y tips que le permitan tener conocimientos básicos y ampliar su alimentación
 
-- **Objetivo a largo plazo:** Llegar a ser una mejor cocinera en varias areas
+- **Objetivo a largo plazo:** tener conocimientos en varias categorías gastronómicas.
 
-- **Preguntas inmediatas:** ¿Cómo puedo ser parte de la comunidad de Cocina? ¿Se pueden sustituir ingredientes que no se tienen por otros con las mismas propiedades?
+- **Preguntas inmediatas:** ¿Cómo puedo ser parte de la comunidad de Cocina? ¿Se pueden sustituir ingredientes que no se tienen por otros con las mismas propiedades? ¿Qué alimentos no pueden faltar en mi día a día para tener una alimentación saludable y balanceada?
 
-- **Otros intereses:** Ir a cenar con sus amigos, viajes con su novio, aprender idiomas
+- **Otros intereses:** los idiomas, los deportes, ir a cenar con sus afectos y viajar por toda la Argentina.
 
 - **Expectativas en el sitio:** Encontrar nuevas recetas, poder salir de lo cotidiano que una persona conoce y/o cocina, enriquecer el paladar, interactuar con otros usuarios.
 
-- **Dispositivo que utiliza para conectarse:** smartphone.
+- **Dispositivo que utiliza para conectarse:** smartphone Samsung A50.
 
-- **Experiencia con la tecnología de la información**: Utiliza apps móviles para las redes sociales como Instagram, Facebook. Utiliza mucho lo que son documentos de textos y el navegador para realizar su trabajo.
+- **Experiencia con la tecnología de la información**: básica. Utiliza principalmente las aplicaciones de redes sociales desde su celular (WhatsApp, Instagram, Twitter, etc.) para mantenerse en contacto e informada. Para su trabajo, utiliza las aplicaciones de documentos de textos y el navegador.
 
- 
+
 **Perfil 2:**
 
 - **Nombre:** Pedro Marcon
 
 - **Edad:** 35
 
-- **Dirección**: Luis Fanti 1035
+- **Dirección**: PH en la ciudad de Rosario.
 
-- **Ocupación:** Cocinero
+- **Ocupación:** Chef.
 
 - **Ingresos**: $80.000
 
-- **Experiencia en cocina**: Cursos realizados de Cocina Light Y Saludable, Cocina Nikkei, Wok Y Chifa, Fanáticos De La Carne
+- **Experiencia en cocina**: alta. Posee varios cursos gastronómicos realizados: cocina saludable, cocina nikkei, wok y chifa, entre otros.
 
-- **Objetivo a corto plazo:** Brindar sus conocimientos a la comunidad
+- **Objetivo a corto plazo:** publicar recetas en el sitio y brindar sus conocimientos a la comunidad.
 
-- **Objetivo a largo plazo:** Ser un cocinero reconocido y poder obtener su propio restaurante
+- **Objetivo a largo plazo:** ser un chef reconocido en el país y poder tener su propio restaurante.
 
-- **Preguntas inmediatas:** ¿Cómo puedo obtener mas reconocimiento? ¿Cómo puedo atraer a más personas para que vean mis recetas?
+- **Preguntas inmediatas:** ¿Cómo puedo obtener mas reconocimiento? ¿Cómo puedo atraer a más personas para que vean mis recetas? ¿Qué tipos de receta le interesa a la gente actualmente?
 
 - **Otros intereses:** Jugar Golf, hacer excursiones, salir de viaje
 
