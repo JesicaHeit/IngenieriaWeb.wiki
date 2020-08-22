@@ -3,6 +3,6 @@
 
 
 ## Diagrama de flujo de páginas de registración y activación de usuarios
-![Diagrama de flujo de páginas](https://drive.google.com/file/d/1Vjbsc5i1MELJOvCTSk9RBG_JNzctWGbT/view?usp=sharing)
+![diag. de flujo de pags](https://raw.githubusercontent.com/eugealbrecht/imagenes-git/master/diag.%20flujo%20de%20pags.PNG)
 
 
