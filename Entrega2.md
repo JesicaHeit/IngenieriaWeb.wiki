@@ -1,4 +1,5 @@
 ## Diagrama de flujo de estados de usuarios
+![diag.](https://raw.githubusercontent.com/eugealbrecht/imagenes-git/master/Diagrama%20en%20blanco.png)
 
 
 
