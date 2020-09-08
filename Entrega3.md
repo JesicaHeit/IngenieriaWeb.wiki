@@ -11,4 +11,5 @@ Diagrama de Flujo de Estados Seguidor
 ![diagrama](https://raw.githubusercontent.com/JesicaHeit/Imagenes-ingweb/master/Seguidores.png)
 
 Modelo de Datos
+
 ![diagrama](https://raw.githubusercontent.com/JesicaHeit/Imagenes-ingweb/master/Modelo.png)
