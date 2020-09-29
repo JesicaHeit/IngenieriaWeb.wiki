@@ -7,7 +7,7 @@ Usuario: admin
 Contraseña: admin123
 
 ## Diagrama de flujo de estados de usuarios
-![diag.](https://raw.githubusercontent.com/eugealbrecht/imagenes-git/master/Diagrama%20en%20blanco.png)
+![estados usuario](https://raw.githubusercontent.com/eugealbrecht/imagenes-git/master/diag.png)
 
 ## Diagrama de flujo de páginas de registración y activación de usuarios
 ![diag.](https://raw.githubusercontent.com/eugealbrecht/imagenes-git/master/Diagrama%20flujo%20de%20p%C3%A1ginas.png)
